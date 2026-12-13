@@ -1,0 +1,10 @@
+Build environment check performed in the ChatGPT container:
+- javac: /usr/bin/javac (OpenJDK 21.0.12.1)
+- java: /usr/bin/java
+- keytool: /usr/bin/keytool
+- Android SDK: not installed / ANDROID_HOME and ANDROID_SDK_ROOT unset
+- aapt2, d8, apksigner, zipalign, android.jar: not found
+- gradle: not found
+- Android SDK download unavailable because DNS/network resolution for dl.google.com failed
+
+Consequently, this environment cannot compile, align, or sign an installable APK. No placeholder or falsely-labelled APK is supplied. The included Android Studio/Gradle project and generated debug keystore are ready to build once an Android SDK and Gradle are available.
